@@ -27,7 +27,7 @@ Research Experience
 * Research Intern, Shanghai AI Lab, June 2023 – December 2023
   * Advisor: Prof. Yu Cheng
 
-Research Focus &amp; Interests
+Research Focus and Interests
 ======
 * Natural Language Processing
 * Machine Learning
